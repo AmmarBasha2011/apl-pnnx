@@ -2,7 +2,7 @@
   "name": "pnnx",
   "package": "pnnx",
   "version": "1.0.0",
-  "title": "مكتبة pnnx — مكتبة pnnx للغة APL للغة APL",
+  "title": "مكتبة pnnx للغة APL",
   "description": "مكتبة pnnx للغة APL. كلمات عربية للغة APL تلف حزمة pnnx.",
   "entry": "pnnx_funcs.py",
   "license": "PSF-2.0",
