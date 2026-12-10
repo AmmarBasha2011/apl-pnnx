@@ -1,20 +1,20 @@
 {
-  "name": "pnnx",
-  "package": "pnnx",
-  "version": "1.0.0",
-  "title": "مكتبة pnnx للغة APL",
-  "description": "مكتبة pnnx للغة APL. كلمات عربية للغة APL تلف حزمة pnnx.",
-  "entry": "pnnx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pnnx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pnnx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pnnx"
+ "name": "pnnx",
+ "package": "pnnx",
+ "version": "1.0.0",
+ "title": "مكتبة pnnx للغة APL",
+ "description": "تبادل نماذج PyTorch بصيغة مفتوحة بأسماء عربية: التحويل والتصدير.",
+ "entry": "pnnx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pnnx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pnnx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pnnx"
 }
